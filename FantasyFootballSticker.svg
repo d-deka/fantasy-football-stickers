@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3000" height="3000" viewBox="0 0 3000 3000">
+  <title>FantasyFootballSticker</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g id="g3">
+      <rect id="rect1" x="177.165" y="274.462" width="2645.67" height="566.929" fill="#e4002b"/>
+      <text id="text2" transform="matrix(1 0 0 1 1497.422 715.551)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="160" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Firstame Lastname</tspan></text>
+      <text id="text1" transform="matrix(1 0 0 1 1501.219 514.442)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="192" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">2026</tspan></text>
+    </g>
+    <g id="g3-9">
+      <rect id="rect1-0" x="177.165" y="1197.352" width="2645.67" height="566.929" fill="#e4002b"/>
+      <text id="text2-0" transform="matrix(1 0 0 1 1497.422 1638.441)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="160" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Firstame Lastname</tspan></text>
+      <text id="text1-1" transform="matrix(1 0 0 1 1501.219 1437.332)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="192" font-weight="900" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">2026</tspan></text>
+    </g>
+    <g id="g3-4">
+      <rect id="rect1-6" x="177.165" y="2120.242" width="2645.67" height="566.929" fill="#e4002b"/>
+      <text id="text2-06" transform="matrix(1 0 0 1 1497.422 2561.331)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="160" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Firstame Lastname</tspan></text>
+      <text id="text1-8" transform="matrix(1 0 0 1 1501.219 2360.222)" x="0" y="0" xml:space="preserve" font-family="Arial, sans-serif" font-size="192" font-weight="900" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">2026</tspan></text>
+    </g>
+  </g>
+</svg>
